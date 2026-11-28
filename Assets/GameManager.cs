@@ -68,6 +68,9 @@ public class GameManager : MonoBehaviour
         if (AudioManager.Instance != null)
             AudioManager.Instance.PlayGameOver();
 
+        // Add this run's score to the saved total (used to buy skins)
+        SkinData.BankScore(score);
+
         int highScore = PlayerPrefs.GetInt("HighScore", 0);
         if (score > highScore)
         {
@@ -87,12 +90,12 @@ public class GameManager : MonoBehaviour
     }
 
     public void RestartGame()
-{
-    Time.timeScale = 1f;
-    SceneManager.LoadScene(SceneManager.GetActiveScene().name);
-}
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
 
-public void GoToMenu()
+    public void GoToMenu()
     {
         Time.timeScale = 1f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex - 1);
