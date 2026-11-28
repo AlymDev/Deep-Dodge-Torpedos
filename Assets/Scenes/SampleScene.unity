@@ -664,7 +664,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d39e0ea66241d39408ae04d9a5160299, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SkinApplier
-  forceSkin: 3
+  forceSkin: -1
   testShieldInterval: 0
   visualModel: {fileID: 0}
   controller: {fileID: 0}
